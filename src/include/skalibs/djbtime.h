@@ -64,11 +64,11 @@ extern int tain_from_localtmn (tain *, localtmn const *) ;
 extern int localtmn_from_sysclock (localtmn *, tain const *, int) ;
 extern int sysclock_from_localtmn (tain *, localtmn const *) ;
 
-#define LOCALTM_FMT 21
+#define LOCALTM_FMT 25
 extern size_t localtm_fmt (char *, struct tm const *) ;
 extern size_t localtm_scan (char const *, struct tm *) ;
 
-#define LOCALTMN_FMT 31
+#define LOCALTMN_FMT 35
 extern size_t localtmn_fmt (char *, localtmn const *) ;
 extern size_t localtmn_scan (char const *, localtmn *) ;
 
