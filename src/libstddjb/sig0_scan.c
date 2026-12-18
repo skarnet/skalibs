@@ -4,6 +4,7 @@
 #include <strings.h>
 
 #include <skalibs/types.h>
+#include <skalibs/nsig.h>
 #include <skalibs/sig.h>
 
 static size_t sig0_scan_norec (char const *s, int *sig)
@@ -17,7 +18,8 @@ static size_t sig0_scan_norec (char const *s, int *sig)
   {
     unsigned int u ;
     size_t len = uint0_scan(s, &u) ;
-    if (len) *sig = u ;
+    if (!len || u > SKALIBS_NSIG) return 0 ;
+    *sig = u ;
     return len ;
   }
 }
