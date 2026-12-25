@@ -18,7 +18,7 @@ static size_t sig0_scan_norec (char const *s, int *sig)
   {
     unsigned int u ;
     size_t len = uint0_scan(s, &u) ;
-    if (!len || u > SKALIBS_NSIG) return 0 ;
+    if (!len || u >= SKALIBS_NSIG) return 0 ;
     *sig = u ;
     return len ;
   }
